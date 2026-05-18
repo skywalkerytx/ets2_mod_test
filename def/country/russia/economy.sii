@@ -1,0 +1,11 @@
+SiiNunit
+{
+
+# MAKE EUROPE GREAT AGAIN - Russia fuel price
+# Real 2026 diesel price: 0.80 EUR/L
+
+economy_data : .economy {
+	fuel_price: 0.8
+}
+
+}

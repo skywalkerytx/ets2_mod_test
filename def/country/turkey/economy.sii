@@ -1,0 +1,11 @@
+SiiNunit
+{
+
+# MAKE EUROPE GREAT AGAIN - Turkey fuel price
+# Real 2026 diesel price: 1.30 EUR/L
+
+economy_data : .economy {
+	fuel_price: 1.3
+}
+
+}

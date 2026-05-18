@@ -1,0 +1,42 @@
+[red]MAKE EUROPE GREAT AGAIN[normal] - Realistic Economy Overhaul v1.0
+
+Think vanilla ETS2 is too easy? Welcome to the real world of European trucking.
+
+[orange]--- FEATURES ---[normal]
+
+[green]Realistic Income[normal]
+Revenue reduced to match real owner-operator economics.
+A 500 km delivery pays ~640 EUR, not 9,000.
+Every euro counts. Every route matters.
+
+[green]2026 Diesel Prices[normal]
+Post Russia-Ukraine war fuel prices by country.
+Germany: 1.98 EUR/L | France: 2.18 EUR/L | Poland: 1.55 EUR/L
+Smart route planning and fuel stops save real money.
+
+[green]Expensive Trucks[normal]
+Entry-level trucks start at ~400-500k EUR.
+Premium rigs cost 800k-1.2M EUR.
+Bank loans are your friend - just like in real life.
+
+[green]Real Truck Wear[normal]
+Tires need service every 10,000 km, replacement every 50,000 km.
+Engines degrade noticeably every 20,000 km.
+Transmissions need attention every 10,000 km.
+Ignoring maintenance = stranded on the road.
+
+[green]Tougher Business[normal]
+AI drivers demand fair pay and generate thin margins.
+Cargo damage costs more. Abandoned jobs cost 25,000 EUR.
+Garages cost more. Truck resale value is lower.
+
+[orange]--- ECONOMICS ---[normal]
+
+Monthly net profit (working 8h/day, 22 days): ~4,600 EUR
+Time to buy first truck from savings: years (use bank loans!)
+Building a fleet: a real long-term strategic challenge
+
+[red]This mod is for experienced players who want a challenge.[normal]
+If you want easy money, this is not the mod for you.
+
+[blue]Based on real 2026 European trucking industry data.[normal]

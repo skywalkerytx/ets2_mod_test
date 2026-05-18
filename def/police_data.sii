@@ -1,0 +1,52 @@
+SiiNunit
+{
+
+# MAKE EUROPE GREAT AGAIN - Police Fines Override
+#
+# Based on real French/German traffic law (2026)
+# Vanilla fines are very mild — these are more realistic
+#
+# NOTE: The fine_amounts array uses indexed entries.
+# If the game version changes the order, this may need updating.
+# The indices below are based on v1.49+ format.
+
+police_data : .police
+{
+	# Fine amounts by offense type (in EUR)
+	# Index reference (may vary by game version):
+	#  0 = speeding (minor, <20 km/h over)
+	#  1 = speeding (moderate, 20-40 km/h over)
+	#  2 = speeding (severe, >40 km/h over)
+	#  3 = running a red light
+	#  4 = wrong way / driving on wrong side
+	#  5 = crash / collision
+	#  6 = avoiding toll
+	#  7 = illegal overtaking
+	#  8 = driving without lights
+	#  9 = using phone while driving
+	# 10 = tired driving
+	# 11 = no rest period
+	# 12 = using damaged vehicle
+
+	# Real European fines (approximate, based on France/Germany average):
+	fine_amounts[0]: 250		# Minor speeding: €250 (was ~€100)
+	fine_amounts[1]: 800		# Moderate speeding: €800 (was ~€200)
+	fine_amounts[2]: 2500		# Severe speeding: €2,500 (was ~€400)
+	fine_amounts[3]: 1500		# Red light: €1,500 (was ~€140)
+	fine_amounts[4]: 2000		# Wrong way: €2,000 (was ~€500)
+	fine_amounts[5]: 5000		# Crash: €5,000 (was ~€500)
+	fine_amounts[6]: 1200		# Toll evasion: €1,200 (was ~€200)
+	fine_amounts[7]: 500		# Illegal overtaking: €500 (was ~€200)
+	fine_amounts[8]: 200		# No lights: €200 (was ~€100)
+	fine_amounts[9]: 300		# Phone use: €300 (was ~€100)
+	fine_amounts[10]: 1500		# Tired driving: €1,500 (was ~€200)
+	fine_amounts[11]: 2000		# No rest: €2,000 (was ~€200)
+	fine_amounts[12]: 800		# Damaged vehicle: €800 (was €500)
+
+	# Damage thresholds for vehicle inspection fines
+	fine_core_damage_treshold: 0.15		# 15% damage triggers fine (was 20%)
+	fine_wheels_damage_treshold: 0.50	# 50% wheel damage triggers fine (was 60%)
+	alert_core_damage_treshold: 0.08	# 8% damage triggers warning (was 10%)
+}
+
+}

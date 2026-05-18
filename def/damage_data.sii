@@ -1,0 +1,53 @@
+SiiNunit
+{
+
+# MAKE EUROPE GREAT AGAIN - Damage & Wear Overhaul
+#
+# Overrides: def/damage_data.sii
+#
+# ETS2 v1.49+ has two wear systems per component:
+#   - Damage (_wear): repairable at service shop
+#   - Wear (_wear_unfixable): only fixed by replacing the part
+#
+# Cabin and chassis have NO distance-based wear (only collision damage).
+#
+# VANILLA vs MEGA comparison (1% accumulation intervals):
+#
+#   Component            | Vanilla Damage | MEGA Damage | Vanilla Wear  | MEGA Wear
+#   ---------------------|----------------|-------------|---------------|----------
+#   Wheels (tires+brake) | 1% / 5,000 km  | 1% / 200 km | 1% / 500 km   | 1% / 500 km
+#   Engine               | 1% / 5,000 km  | 1% / 400 km | 1% / 50,000 km| 1% / 1,000 km
+#   Transmission         | 1% / 5,000 km  | 1% / 200 km | 1% / 50,000 km| 1% / 500 km
+#
+# Practical effect (when you need to visit the shop):
+#   Wheels damage:  ~50% at 10,000 km → service needed
+#   Wheels wear:    100% at 50,000 km → replacement needed (€1,500)
+#   Engine damage:  ~50% at 20,000 km → service needed
+#   Engine wear:    100% at 100,000 km → overhaul needed (€5,000)
+#   Trans damage:   ~50% at 10,000 km → service needed
+#   Trans wear:     100% at 50,000 km → replacement needed (€3,000)
+#
+# NOTE: The exact unit name below (damage_data : .damage) may need to be
+# adjusted to match your game version. If the mod doesn't affect wear rates,
+# extract your game's def.scs and check the unit name in the original
+# damage_data.sii file, then update the name below to match.
+
+damage_data : .damage
+{
+	# ---- WHEELS (tires + brakes) ----
+	# Service interval: 10,000 km | Replacement: 50,000 km
+	wheel_wear: 5e-5
+	wheel_wear_unfixable: 2e-5
+
+	# ---- ENGINE ----
+	# Service interval: 20,000 km | Replacement: 100,000 km
+	engine_wear: 2.5e-5
+	engine_wear_unfixable: 1e-5
+
+	# ---- TRANSMISSION ----
+	# Service interval: 10,000 km | Replacement: 50,000 km
+	transmission_wear: 5e-5
+	transmission_wear_unfixable: 2e-5
+}
+
+}

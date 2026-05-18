@@ -1,0 +1,12 @@
+SiiNunit
+{
+mod_package : .mega_economy
+{
+	package_version: "1.0"
+	display_name: "MAKE EUROPE GREAT AGAIN"
+	author: "MEGA"
+	category[]: "other"
+	icon: "mod_icon.jpg"
+	description_file: "mod_description.txt"
+}
+}

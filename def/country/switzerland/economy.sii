@@ -1,0 +1,11 @@
+SiiNunit
+{
+
+# MAKE EUROPE GREAT AGAIN - Switzerland fuel price
+# Real 2026 diesel price: 2.15 EUR/L
+
+economy_data : .economy {
+	fuel_price: 2.15
+}
+
+}

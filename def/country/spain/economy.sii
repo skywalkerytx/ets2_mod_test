@@ -1,0 +1,11 @@
+SiiNunit
+{
+
+# MAKE EUROPE GREAT AGAIN - Spain fuel price
+# Real 2026 diesel price: 1.65 EUR/L
+
+economy_data : .economy {
+	fuel_price: 1.65
+}
+
+}

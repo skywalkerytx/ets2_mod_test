@@ -1,0 +1,11 @@
+SiiNunit
+{
+
+# MAKE EUROPE GREAT AGAIN - Belgium fuel price
+# Real 2026 diesel price: 2.05 EUR/L
+
+economy_data : .economy {
+	fuel_price: 2.05
+}
+
+}
